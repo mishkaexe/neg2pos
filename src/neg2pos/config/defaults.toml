@@ -1,0 +1,56 @@
+# Default processing parameters for neg2pos
+
+[defaults]
+gamma = 2.2
+clahe = true
+clahe_clip = 2.0
+scurve = true
+scurve_contrast = 8.0
+output_format = "tiff"
+bit_depth = 16
+black_clip = 0.005
+white_clip = 0.005
+
+[processing]
+max_workers = 4
+preserve_metadata = true
+
+# Film-specific presets for common B&W stocks
+[film_presets.tri_x]
+description = "Kodak Tri-X 400 (high contrast)"
+gamma = 2.4
+scurve_contrast = 10.0
+clahe_clip = 2.5
+
+[film_presets.hp5]
+description = "Ilford HP5 Plus 400 (balanced)"
+gamma = 2.2
+scurve_contrast = 7.0
+clahe_clip = 2.0
+
+[film_presets.tmax100]
+description = "Kodak T-Max 100 (fine grain, low contrast)"
+gamma = 2.0
+scurve_contrast = 6.0
+clahe_clip = 1.5
+
+[film_presets.tmax400]
+description = "Kodak T-Max 400"
+gamma = 2.2
+scurve_contrast = 8.0
+clahe_clip = 2.0
+
+[film_presets.delta400]
+description = "Ilford Delta 400"
+gamma = 2.3
+scurve_contrast = 8.5
+clahe_clip = 2.2
+
+# Future: Color negative presets
+[film_presets.portra400]
+description = "Kodak Portra 400 (color - future)"
+enabled = false
+
+[film_presets.ektar100]
+description = "Kodak Ektar 100 (color - future)"
+enabled = false

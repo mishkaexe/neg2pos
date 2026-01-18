@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: neg2pos
+Version: 0.1.dev1+g11bf71253
+Summary: Convert film negatives to positive images
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: typer>=0.9
+Requires-Dist: opencv-python>=4.8
+Requires-Dist: numpy>=1.24
+Requires-Dist: Pillow>=10.0
+Requires-Dist: piexif>=1.1
+Requires-Dist: rich>=13.0
+Requires-Dist: scikit-image>=0.21
+Provides-Extra: heif
+Requires-Dist: pillow-heif>=0.15; extra == "heif"
+Provides-Extra: raw
+Requires-Dist: rawpy>=0.18; extra == "raw"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Requires-Dist: pytest-mock>=3.12; extra == "dev"
+Requires-Dist: ruff>=0.1; extra == "dev"
+Requires-Dist: mypy>=1.7; extra == "dev"
+Dynamic: license-file

@@ -38,10 +38,10 @@ neg2pos/
 ```
 
 **Acceptance criteria:**
-- [ ] All directories created with proper nesting
-- [ ] All `__init__.py` files are empty (will be populated later)
-- [ ] Structure matches PRD specification exactly
-- [ ] Directory names use lowercase with underscores
+- [x] All directories created with proper nesting
+- [x] All `__init__.py` files are empty (will be populated later)
+- [x] Structure matches PRD specification exactly
+- [x] Directory names use lowercase with underscores
 
 **Commands:**
 ```bash
@@ -130,11 +130,11 @@ select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM"]
 ```
 
 **Acceptance criteria:**
-- [ ] File parses correctly as valid TOML
-- [ ] All dependencies include minimum versions
-- [ ] Script entry point references correct module path
-- [ ] Pytest configuration includes coverage reporting
-- [ ] Ruff linting rules match Python 3.10+ standards
+- [x] File parses correctly as valid TOML
+- [x] All dependencies include minimum versions
+- [x] Script entry point references correct module path
+- [x] Pytest configuration includes coverage reporting
+- [x] Ruff linting rules match Python 3.10+ standards
 
 ---
 
@@ -172,9 +172,9 @@ SOFTWARE.
 ```
 
 **Acceptance criteria:**
-- [ ] File named exactly `LICENSE` (no extension)
-- [ ] Contains standard MIT License text
-- [ ] Author/year placeholders are present
+- [x] File named exactly `LICENSE` (no extension)
+- [x] Contains standard MIT License text
+- [x] Author/year placeholders are present
 
 ---
 
@@ -224,9 +224,9 @@ if __name__ == "__main__":
 ```
 
 **Acceptance criteria:**
-- [ ] File imports CLI app correctly
-- [ ] Executes only when run as main module
-- [ ] No additional logic beyond app invocation
+- [x] File imports CLI app correctly
+- [x] Executes only when run as main module
+- [x] No additional logic beyond app invocation
 
 ---
 
@@ -375,11 +375,11 @@ def histogram_stretch(
 - Verify 16-bit precision is preserved
 
 **Acceptance criteria:**
-- [ ] Handles both grayscale and color images
-- [ ] Supports 8-bit and 16-bit depths
-- [ ] Returns copy when high <= low
-- [ ] Uses float32 for intermediate calculations
-- [ ] Clips to valid range before returning
+- [x] Handles both grayscale and color images
+- [x] Supports 8-bit and 16-bit depths
+- [x] Returns copy when high <= low
+- [x] Uses float32 for intermediate calculations
+- [x] Clips to valid range before returning
 
 ---
 
@@ -492,11 +492,11 @@ def linear_to_srgb(linear: np.ndarray) -> np.ndarray:
 - Verify negative gamma raises ValueError
 
 **Acceptance criteria:**
-- [ ] apply_gamma handles both uint8 and uint16
-- [ ] Gamma values validated (must be positive)
-- [ ] linear_to_srgb uses correct sRGB formula
-- [ ] Numerical stability with edge values
-- [ ] Clear docstrings with formulas
+- [x] apply_gamma handles both uint8 and uint16
+- [x] Gamma values validated (must be positive)
+- [x] linear_to_srgb uses correct sRGB formula
+- [x] Numerical stability with edge values
+- [x] Clear docstrings with formulas
 
 ---
 
@@ -582,11 +582,11 @@ def sigmoid_curve(
 - Compare against expected sigmoid values
 
 **Acceptance criteria:**
-- [ ] Implements correct sigmoid formula
-- [ ] Normalizes output to full range
-- [ ] Validates contrast > 0
-- [ ] Validates 0 <= midpoint <= 1
-- [ ] Handles both uint8 and uint16
+- [x] Implements correct sigmoid formula
+- [x] Normalizes output to full range
+- [x] Validates contrast > 0
+- [x] Validates 0 <= midpoint <= 1
+- [x] Handles both uint8 and uint16
 
 ---
 
@@ -721,12 +721,12 @@ def process_bw_negative(
 - Verify gamma=1.0 skips gamma step
 
 **Acceptance criteria:**
-- [ ] All processing steps executed in documented order
-- [ ] Handles 16-bit CLAHE conversion correctly
-- [ ] Creates output directory if missing
-- [ ] Validates input file exists and is readable
-- [ ] Returns None, saves file to disk
-- [ ] Comprehensive error handling
+- [x] All processing steps executed in documented order
+- [x] Handles 16-bit CLAHE conversion correctly
+- [x] Creates output directory if missing
+- [x] Validates input file exists and is readable
+- [x] Returns None, saves file to disk
+- [x] Comprehensive error handling
 
 ---
 
@@ -894,11 +894,11 @@ def get_image_info(path: Path) -> dict:
 - Test HEIC without pillow-heif shows helpful error
 
 **Acceptance criteria:**
-- [ ] Supports all formats in SUPPORTED_FORMATS
-- [ ] Preserves 16-bit depth when available
-- [ ] Clear error messages for missing dependencies
-- [ ] Consistent BGR channel order for color images
-- [ ] get_image_info works without full load
+- [x] Supports all formats in SUPPORTED_FORMATS
+- [x] Preserves 16-bit depth when available
+- [x] Clear error messages for missing dependencies
+- [x] Consistent BGR channel order for color images
+- [x] get_image_info works without full load
 
 ---
 
@@ -1038,12 +1038,12 @@ def save_image_batch(
 - Test batch save creates correct filenames
 
 **Acceptance criteria:**
-- [ ] Handles JPEG, PNG, TIFF formats
-- [ ] Applies format-specific compression params
-- [ ] Creates output directory if missing
-- [ ] Validates quality parameter range
-- [ ] Batch save uses zero-padded numbering
-- [ ] Returns success/failure clearly
+- [x] Handles JPEG, PNG, TIFF formats
+- [x] Applies format-specific compression params
+- [x] Creates output directory if missing
+- [x] Validates quality parameter range
+- [x] Batch save uses zero-padded numbering
+- [x] Returns success/failure clearly
 
 ---
 
@@ -1214,11 +1214,11 @@ def add_processing_metadata(path: Path, params: Dict[str, Any]) -> None:
 - Test processing metadata serialization
 
 **Acceptance criteria:**
-- [ ] Reads EXIF without errors
-- [ ] Handles missing EXIF gracefully
-- [ ] Preserves existing tags when merging
-- [ ] Correctly rotates images per EXIF orientation
-- [ ] Encodes processing params as JSON in UserComment
+- [x] Reads EXIF without errors
+- [x] Handles missing EXIF gracefully
+- [x] Preserves existing tags when merging
+- [x] Correctly rotates images per EXIF orientation
+- [x] Encodes processing params as JSON in UserComment
 
 ---
 
@@ -1347,10 +1347,10 @@ def lab_to_rgb(img: np.ndarray) -> np.ndarray:
 - Test LAB conversion round-trip
 
 **Acceptance criteria:**
-- [ ] Detects Display P3 profiles correctly
-- [ ] Converts to sRGB using proper rendering intent
-- [ ] Handles missing profiles gracefully
-- [ ] LAB conversions are reversible
+- [x] Detects Display P3 profiles correctly
+- [x] Converts to sRGB using proper rendering intent
+- [x] Handles missing profiles gracefully
+- [x] LAB conversions are reversible
 
 ---
 
@@ -1525,10 +1525,10 @@ def validate_batch_inputs(
 - Test format validation normalizes input
 
 **Acceptance criteria:**
-- [ ] All validators raise ValueError with clear messages
-- [ ] validate_file_exists returns Path object
-- [ ] validate_output_format normalizes case/dots
-- [ ] Batch validation collects all errors
+- [x] All validators raise ValueError with clear messages
+- [x] validate_file_exists returns Path object
+- [x] validate_output_format normalizes case/dots
+- [x] Batch validation collects all errors
 
 ---
 
@@ -1603,10 +1603,10 @@ enabled = false
 ```
 
 **Acceptance criteria:**
-- [ ] Valid TOML syntax
-- [ ] Contains all parameters from PRD
-- [ ] Film presets use realistic values
-- [ ] Color presets marked as disabled/future
+- [x] Valid TOML syntax ✓ (verified by test_defaults_toml_valid_syntax)
+- [x] Contains all parameters from PRD ✓ (verified by test_defaults_section_contains_required_parameters)
+- [x] Film presets use realistic values ✓ (verified by test_film_presets_use_realistic_values)
+- [x] Color presets marked as disabled/future ✓ (verified by test_color_presets_marked_as_disabled)
 
 ---
 
@@ -1797,11 +1797,11 @@ def list_presets(config: Optional[Dict] = None) -> Dict[str, str]:
 - Test config merging
 
 **Acceptance criteria:**
-- [ ] Searches config locations in priority order
-- [ ] Falls back to hardcoded defaults if no file
-- [ ] get_preset validates preset exists
-- [ ] Disabled presets raise helpful error
-- [ ] list_presets shows only enabled presets
+- [x] Searches config locations in priority order
+- [x] Falls back to hardcoded defaults if no file
+- [x] get_preset validates preset exists
+- [x] Disabled presets raise helpful error
+- [x] list_presets shows only enabled presets
 
 ---
 
@@ -2172,12 +2172,12 @@ if __name__ == "__main__":
 - Test error handling for missing files
 
 **Acceptance criteria:**
-- [ ] All commands have --help text
-- [ ] Rich formatting for progress/errors
-- [ ] Validates all parameters before processing
-- [ ] Batch mode shows progress bar
-- [ ] Presets command shows table
-- [ ] Exit codes: 0 = success, 1 = error
+- [x] All commands have --help text
+- [x] Rich formatting for progress/errors
+- [x] Validates all parameters before processing
+- [x] Batch mode shows progress bar
+- [x] Presets command shows table
+- [x] Exit codes: 0 = success, 1 = error
 
 ---
 

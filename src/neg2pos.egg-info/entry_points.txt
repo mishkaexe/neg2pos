@@ -1,0 +1,2 @@
+[console_scripts]
+neg2pos = neg2pos.cli:app
